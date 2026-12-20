@@ -1,110 +1,180 @@
-aandd.co.jp:2053#DE 电信优选[aandd.co.jp 180ms]
-absen.com:2053#DE 电信优选[absen.com 174ms]
-aftership.com:2096#DE 电信优选[aftership.com 162ms]
-api.producthunt.com:2083#DE 电信优选[api.producthunt.com 191ms]
-assets.bizclikmedia.net:443#DE 电信优选[assets.bizclikmedia.net 200ms]
-builtbybuffalo.com:8443#DE 电信优选[builtbybuffalo.com 212ms]
-cdnjs.com:2053#DE 电信优选[cdnjs.com 167ms]
-centerofthewest.org:2083#DE 电信优选[centerofthewest.org 189ms]
-cf-ip-site.vov.moe:8443#DE 电信优选[cf-ip-site.vov.moe 227ms]
-dash.domain.digitalplat.org:2087#DE 电信优选[dash.domain.digitalplat.org 181ms]
-fictiv.com:8443#DE 电信优选[fictiv.com 192ms]
-flightradar24.com:2053#DE 电信优选[flightradar24.com 181ms]
-garuda-indonesia.com:2053#DE 电信优选[garuda-indonesia.com 171ms]
-hentaiverse.org:2087#DE 电信优选[hentaiverse.org 200ms]
-hostinger.com:2096#DE 电信优选[hostinger.com 170ms]
-hubspot.com:2087#DE 电信优选[hubspot.com 204ms]
-investorrelations.medtronic.com:8443#DE 电信优选[investorrelations.medtronic.com 377ms]
-ip.sb:443#DE 电信优选[ip.sb 165ms]
-jquery.com:8443#DE 电信优选[jquery.com 166ms]
-linkvertise.com:8443#DE 电信优选[linkvertise.com 197ms]
-nodejs.org:8443#DE 电信优选[nodejs.org 166ms]
-oxylabs.io:443#DE 电信优选[oxylabs.io 161ms]
-registry.npmjs.org:8443#DE 电信优选[registry.npmjs.org 724ms]
-resources.biginterview.com:2096#DE 电信优选[resources.biginterview.com 189ms]
-sellerlogic.com:443#DE 电信优选[sellerlogic.com 190ms]
-singapore.com:2083#DE 电信优选[singapore.com 239ms]
-static.elfsight.com:443#DE 电信优选[static.elfsight.com 169ms]
-support.communilink.net:2096#DE 电信优选[support.communilink.net 184ms]
-uptimerobot.com:2083#DE 电信优选[uptimerobot.com 178ms]
-w3.org:8443#DE 电信优选[w3.org 176ms]
-www.apnic.net:443#DE 电信优选[www.apnic.net 165ms]
-www.applevis.com:8443#DE 电信优选[www.applevis.com 162ms]
-www.copilot.com:8443#DE 电信优选[www.copilot.com 172ms]
-www.donaldjtrump.com:2087#DE 电信优选[www.donaldjtrump.com 176ms]
-www.hypixel.net:2053#DE 电信优选[www.hypixel.net 175ms]
-www.lbl.gov:2087#DE 电信优选[www.lbl.gov 176ms]
-www.moc.gov.tw:2083#DE 电信优选[www.moc.gov.tw 352ms]
-www.nomios.com:2087#DE 电信优选[www.nomios.com 190ms]
-www.postman.com:2087#DE 电信优选[www.postman.com 190ms]
-www.redboxtools.com:2096#DE 电信优选[www.redboxtools.com 191ms]
-www.roche.com:2083#DE 电信优选[www.roche.com 721ms]
-www.ventusky.com:2096#DE 电信优选[www.ventusky.com 171ms]
-www.whatismyip.com:443#DE 电信优选[www.whatismyip.com 206ms]
-224322.xyz:2096#JP 电信优选[224322.xyz 123ms]
-api.gzcrtw.com:2083#JP 电信优选[api.gzcrtw.com 172ms]
-auto.dolby.dpdns.org:2087#JP 电信优选[auto.dolby.dpdns.org 151ms]
-baota.us.kg:2087#JP 电信优选[baota.us.kg 151ms]
-bbs.alipansou.com:8443#JP 电信优选[bbs.alipansou.com 116ms]
-cdn.667891.xyz:443#JP 电信优选[cdn.667891.xyz 115ms]
-cf.877774.xyz:2083#JP 电信优选[cf.877774.xyz 174ms]
-cf.3666888.xyz:2087#JP 电信优选[cf.3666888.xyz 129ms]
-cf.xreak.top:8443#JP 电信优选[cf.xreak.top 132ms]
-eii.at:8443#JP 电信优选[eii.at 112ms]
-idc.urkeji.com:443#JP 电信优选[idc.urkeji.com 146ms]
-p.etime.vip:2083#JP 电信优选[p.etime.vip 102ms]
-tt.78607323.xyz:443#JP 电信优选[tt.78607323.xyz 143ms]
-www.5199dy.com:2087#JP 电信优选[www.5199dy.com 185ms]
-www.wuduanyun.com:8443#JP 电信优选[www.wuduanyun.com 199ms]
-bizclikmedia.com:2096#NL 电信优选[bizclikmedia.com 188ms]
-ooo.0o0.ooo:8443#NL 电信优选[ooo.0o0.ooo 197ms]
-53.fs1.hubspotusercontent-na1.net:443#SG 电信优选[53.fs1.hubspotusercontent-na1.net 102ms]
-101yaoye.com:2087#SG 电信优选[101yaoye.com 191ms]
-academy.7shifts.com:2087#SG 电信优选[academy.7shifts.com 106ms]
-cdn.7zz.cn:2053#SG 电信优选[cdn.7zz.cn 180ms]
-cf.777791.xyz:2053#SG 电信优选[cf.777791.xyz 151ms]
-constitution.congress.gov:8443#SG 电信优选[constitution.congress.gov 102ms]
-coreweave.com:2087#SG 电信优选[coreweave.com 102ms]
-egov.uscis.gov:2096#SG 电信优选[egov.uscis.gov 109ms]
-funko.com:2096#SG 电信优选[funko.com 106ms]
-guide.for.edu.sg:2096#SG 电信优选[guide.for.edu.sg 105ms]
-jobsdb.com:2053#SG 电信优选[jobsdb.com 108ms]
-kickstarter.com:2096#SG 电信优选[kickstarter.com 107ms]
-linear.app:8443#SG 电信优选[linear.app 113ms]
-login.rockwellautomation.com:2053#SG 电信优选[login.rockwellautomation.com 121ms]
-m.iyf.tv:2053#SG 电信优选[m.iyf.tv 99ms]
-markmonitor.com:2053#SG 电信优选[markmonitor.com 101ms]
-openai.com:2087#SG 电信优选[openai.com 96ms]
-prizepicks.com:2087#SG 电信优选[prizepicks.com 100ms]
-serviceshub.samsclub.com:2096#SG 电信优选[serviceshub.samsclub.com 93ms]
-spring.io:443#SG 电信优选[spring.io 105ms]
-staticdelivery.nexusmods.com:443#SG 电信优选[staticdelivery.nexusmods.com 109ms]
-store.ubi.com:2096#SG 电信优选[store.ubi.com 109ms]
-stores.staples.com:443#SG 电信优选[stores.staples.com 108ms]
-uspto.gov:8443#SG 电信优选[uspto.gov 104ms]
-versantstore.pearson.com:2096#SG 电信优选[versantstore.pearson.com 112ms]
-wppaunz.com:2087#SG 电信优选[wppaunz.com 113ms]
-www.akasantech.com:2083#SG 电信优选[www.akasantech.com 137ms]
-www.bis.gov:2087#SG 电信优选[www.bis.gov 107ms]
-www.blibli.com:443#SG 电信优选[www.blibli.com 114ms]
-www.broadcom.com:8443#SG 电信优选[www.broadcom.com 101ms]
-www.carousell.sg:2053#SG 电信优选[www.carousell.sg 111ms]
-www.crazygames.fr:443#SG 电信优选[www.crazygames.fr 105ms]
-www.dbs.com.sg:2083#SG 电信优选[www.dbs.com.sg 116ms]
-www.deepl.com:2096#SG 电信优选[www.deepl.com 113ms]
-www.dentoncounty.gov:8443#SG 电信优选[www.dentoncounty.gov 178ms]
-www.giannidelprete.it:2083#SG 电信优选[www.giannidelprete.it 104ms]
-www.gov.il:2053#SG 电信优选[www.gov.il 120ms]
-www.jp.pima.gov:2087#SG 电信优选[www.jp.pima.gov 109ms]
-www.leics.police.uk:443#SG 电信优选[www.leics.police.uk 117ms]
-www.mastervolt.com:2083#SG 电信优选[www.mastervolt.com 119ms]
-www.sage.com:2096#SG 电信优选[www.sage.com 99ms]
-www.shopify.com:2083#SG 电信优选[www.shopify.com 98ms]
-www.sloomb.com:2096#SG 电信优选[www.sloomb.com 102ms]
-www.sofi.com:2053#SG 电信优选[www.sofi.com 104ms]
-www.udacity.com:2096#SG 电信优选[www.udacity.com 103ms]
-www.vmware.com:8443#SG 电信优选[www.vmware.com 111ms]
-www.wto.org:2083#SG 电信优选[www.wto.org 108ms]
-www.zendesk.com:8443#SG 电信优选[www.zendesk.com 97ms]
-dnew.cc:2087#US 电信优选[dnew.cc 171ms]
-www.ntu.edu.sg:2083#US 电信优选[www.ntu.edu.sg 187ms]
+www.decathlon.com:443#🇨🇦CA
+70mai.store:443#🇨🇦CA
+tomleemusic.com.hk:443#🇨🇦CA
+sasa.com:443#🇨🇦CA
+citysuper.com.hk:443#🇨🇦CA
+store.sony.com.sg:443#🇨🇦CA
+decathlon.qa:443#🇨🇦CA
+crocs.com.vn:443#🇨🇦CA
+converse.co.jp:443#🇨🇦CA
+shop.glico.com:443#🇨🇦CA
+acjp2.cloudflarest.link:443#🇨🇦CA
+achk.cloudflarest.link:443#🇨🇦CA
+www.visa.cn:443#🇨🇳CN
+www.samsungbiologics.com:443#🇰🇷KR
+store.ubi.com:443#🇺🇸US
+serviceshub.samsclub.com:443#🇺🇸US
+www.allianz.com:443#🇺🇸US
+www.asda.com:443#🇺🇸US
+www.shopify.com:443#🇺🇸US
+cookiebot.com:443#🇺🇸US
+bluehost.com:443#🇺🇸US
+nexusmods.com:443#🇺🇸US
+glassdoor.com:443#🇺🇸US
+www.jimdo.com:443#🇺🇸US
+openai.com:443#🇺🇸US
+jobsdb.com:443#🇺🇸US
+www.sage.com:443#🇺🇸US
+www.speedtest.net:443#🇺🇸US
+investor.apple.com:443#🇺🇸US
+markmonitor.com:443#🇺🇸US
+store.epicgames.com:443#🇺🇸US
+mycareer.verizon.com:443#🇺🇸US
+onetrust.com:443#🇺🇸US
+www.affirm.com:443#🇺🇸US
+www.zendesk.com:443#🇺🇸US
+www.doordash.com:443#🇺🇸US
+digitalocean.com:443#🇺🇸US
+ringcentral.com:443#🇺🇸US
+chrono24.com:443#🇺🇸US
+www.wto.org:443#🇺🇸US
+www.mskcc.org:443#🇺🇸US
+cdn.jsdelivr.net:443#🇺🇸US
+www.broadcom.com:443#🇺🇸US
+www.nestle.com:443#🇺🇸US
+homecare.stryker.com:443#🇺🇸US
+www.emerson.com:443#🇺🇸US
+visit.honeywell.com:443#🇺🇸US
+polestar.com:443#🇺🇸US
+auctions.ihg.com.cn:443#🇺🇸US
+woodsbagot.com:443#🇺🇸US
+www.transunion.hk:443#🇺🇸US
+www.hongkongairport.com:443#🇺🇸US
+deepin.org:443#🇺🇸US
+www.police.uk:443#🇺🇸US
+www.leics.police.uk:443#🇺🇸US
+china.mfa.gov.ua:443#🇺🇸US
+visa.com:443#🇺🇸US
+www.tpg.com:443#🇺🇸US
+www.wilshire.com:443#🇺🇸US
+engage.cloudflareclient.com:443#🇺🇸US
+cloudflare-eth.com:443#🇺🇸US
+cloudflare.dev:443#🇺🇸US
+cloudflare.net:443#🇺🇸US
+r2.dev:443#🇺🇸US
+pages.dev:443#🇺🇸US
+cdnjs.com:443#🇺🇸US
+cloudflare-ech.com:443#🇺🇸US
+static.cloudflareinsights.com:443#🇺🇸US
+ln.edu.hk:443#🇺🇸US
+www.ntu.edu.sg:443#🇺🇸US
+www.ox.ac.uk:443#🇺🇸US
+columbia.edu:443#🇺🇸US
+www.udacity.com:443#🇺🇸US
+for.edu.sg:443#🇺🇸US
+www.researchgate.net:443#🇺🇸US
+saas.sin.fan:443#🇺🇸US
+cloudflare.182682.xyz:443#🇺🇸US
+skk.moe:443#🇺🇸US
+bestcf.030101.xyz:443#🇺🇸US
+cf.877774.xyz:443#🇺🇸US
+yg1.ygkkk.dpdns.org:443#🇺🇸US
+cf.090227.xyz:443#🇺🇸US
+cf.3666888.xyz:443#🇺🇸US
+ct.877774.xyz:443#🇺🇸US
+ct.cloudflare.byoip.top:443#🇺🇸US
+cu.877774.xyz:443#🇺🇸US
+cu.cloudflare.byoip.top:443#🇺🇸US
+cmcc.877774.xyz:443#🇺🇸US
+cm.cloudflare.byoip.top:443#🇺🇸US
+ubuntu.com.cn:443#🇺🇸US
+www.nestle.com.cn:443#🇺🇸US
+ir.yuntongxun.com:443#🇺🇸US
+fossilchina.cn:443#🇺🇸US
+52pojie.org:443#🇺🇸US
+jebsen.com:443#🇺🇸US
+www.hthkh.com:443#🇺🇸US
+www.caritas.org.hk:443#🇺🇸US
+www.aeon.com.hk:443#🇺🇸US
+www.aeon.info:443#🇺🇸US
+news.cathaypacific.com:443#🇺🇸US
+hongkongairport.com:443#🇺🇸US
+foodpanda.hk:443#🇺🇸US
+www.stheadline.com:443#🇺🇸US
+www.mplus.org.hk:443#🇺🇸US
+yesstyle.com:443#🇺🇸US
+www.yata.hk:443#🇺🇸US
+pfizer.com.hk:443#🇺🇸US
+cyberport.com.hk:443#🇺🇸US
+advantech.com:443#🇺🇸US
+leyun.cloud:443#🇺🇸US
+newsmarket.com.tw:443#🇺🇸US
+www.buy123.com.tw:443#🇺🇸US
+www.pcone.com.tw:443#🇺🇸US
+104.com.tw:443#🇺🇸US
+lac.com.tw:443#🇺🇸US
+shopback.com.tw:443#🇺🇸US
+www.airasia.com:443#🇺🇸US
+www.allianz.com.my:443#🇺🇸US
+www.dbs.com:443#🇺🇸US
+www.razer.com:443#🇺🇸US
+ralphlauren.com.sg:443#🇺🇸US
+shoppes.marinabaysands.com:443#🇺🇸US
+camperandnicholsons.com:443#🇺🇸US
+drivewealth.com:443#🇺🇸US
+www.ooredoo.qa:443#🇺🇸US
+qnb.com:443#🇺🇸US
+www.lacoste.qa:443#🇺🇸US
+www.nike.qa:443#🇺🇸US
+starbucks.qa:443#🇺🇸US
+locknlock.vn:443#🇺🇸US
+guardian.com.vn:443#🇺🇸US
+vinhomes.vn:443#🇺🇸US
+batdongsan.com.vn:443#🇺🇸US
+chotot.com:443#🇺🇸US
+www.vexere.com:443#🇺🇸US
+www.allianz.co.th:443#🇺🇸US
+www.bitkub.com:443#🇺🇸US
+www.kingpower.com:443#🇺🇸US
+www.bumrungrad.com:443#🇺🇸US
+www.nokair.com:443#🇺🇸US
+www.minorhotels.com:443#🇺🇸US
+www.toysrus.co.th:443#🇺🇸US
+www.bathandbodyworks.co.th:443#🇺🇸US
+www.victoriassecretbeauty.co.th:443#🇺🇸US
+www.allianz.co.id:443#🇺🇸US
+www.kohler.co.id:443#🇺🇸US
+allot.com:443#🇺🇸US
+www.mizuno.com:443#🇺🇸US
+edion.co.jp:443#🇺🇸US
+diesel.co.jp:443#🇺🇸US
+ten.com:443#🇺🇸US
+www.mlb-korea.com:443#🇺🇸US
+uplus.co.kr:443#🇺🇸US
+www.hyundai.com:443#🇺🇸US
+www.kia.com:443#🇺🇸US
+www.airpremia.com:443#🇺🇸US
+doosan.com:443#🇺🇸US
+ct.090227.xyz:443#🇺🇸US
+cmcc.090227.xyz:443#🇺🇸US
+cf.0sm.com:443#🇺🇸US
+cfip.1323123.xyz:443#🇺🇸US
+cf.877771.xyz:443#🇺🇸US
+cf.345673.xyz:443#🇺🇸US
+ips.993888.xyz:443#🇺🇸US
+ns.dnsspeed.top:443#🇺🇸US
+cnamefuckxxs.yuchen.icu:443#🇺🇸US
+cloudflare-ip.mofashi.ltd:443#🇺🇸US
+cdn.tzpro.xyz:443#🇺🇸US
+www.apnic.net:443#🇺🇸US
+time.is:443#🇺🇸US
+icook.hk:443#🇺🇸US
+icook.tw:443#🇺🇸US
+ip.sb:443#🇺🇸US
+japan.com:443#🇺🇸US
+malaysia.com:443#🇺🇸US
+russia.com:443#🇺🇸US
+singapore.com:443#🇺🇸US
+www.visa.com.sg:443#🇺🇸US
+www.visa.com.hk:443#🇺🇸US
+cf.tencentapp.cn:443#未解析
